@@ -80,6 +80,18 @@ I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Com
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>C2P – Company Website &nbsp;<img src="https://img.shields.io/badge/Private-company%20project-6e7681?style=flat-square&labelColor=0d1117" alt="Private company project" /></h4>
+      <p>Responsive company website built at Analogics Tech using React.js and JavaScript, with a modern, user-friendly interface and reusable components.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-1f2937?style=flat-square" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-1f2937?style=flat-square" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-1f2937?style=flat-square" alt="HTML and CSS" />
+        <img src="https://img.shields.io/badge/Responsive%20UI-1f2937?style=flat-square" alt="Responsive UI" />
+      </p>
+    </td>
+  </tr>
 </table>
 
 <img src="assets/divider.svg" width="100%" alt="" />
