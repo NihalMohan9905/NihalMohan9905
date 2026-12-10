@@ -86,7 +86,6 @@ I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Com
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NihalMohan9905&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7dd3fc&icon_color=818cf8&text_color=c9d1d9&hide=contribs" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=NihalMohan9905&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
 </div>
 
