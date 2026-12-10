@@ -96,14 +96,6 @@ I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Com
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=NihalMohan9905&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=7DD3FC&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak" />
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
 ### Connect
 
 <a href="https://www.linkedin.com/in/nihalkasturi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
