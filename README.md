@@ -12,8 +12,9 @@
 
 ### About
 
-I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Computer Science and Engineering**. I build responsive, maintainable web applications with React.js and JavaScript, and I'm interested in practical **AI applications** and **prompt engineering**.
+I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Computer Science and Engineering**. I build responsive, **interactive websites** with React.js and JavaScript, and I use **AI tools** to design and build them faster. I'm also interested in practical **AI applications** and **prompt engineering**.
 
+- Building interactive websites with the help of AI tools
 - Building responsive company websites and reusable UI components
 - Focused on performance, clean structure and a good user experience
 - Exploring how AI can power useful, real-world tools
@@ -29,7 +30,7 @@ I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Com
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,java&theme=dark" alt="Node.js, Java" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" /></td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
@@ -37,7 +38,7 @@ I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Com
   </tr>
   <tr>
     <td><b>AI</b></td>
-    <td>AI applications &nbsp;·&nbsp; Prompt engineering &nbsp;·&nbsp; LLM API integration</td>
+    <td>AI-assisted web development &nbsp;·&nbsp; AI applications &nbsp;·&nbsp; Prompt engineering &nbsp;·&nbsp; LLM API integration</td>
   </tr>
 </table>
 
