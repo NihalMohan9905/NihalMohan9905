@@ -5,6 +5,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/nihalkasturi"><img src="https://img.shields.io/badge/LinkedIn-nihalkasturi-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+<a href="https://nihalmohan9905.github.io/"><img src="https://img.shields.io/badge/Portfolio-nihalmohan9905.github.io-818cf8?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
 <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-38bdf8?style=flat-square&labelColor=0d1117" alt="Location" />
 </div>
 
@@ -58,6 +59,28 @@ I'm a **Web Developer at Analogics Tech Pvt Ltd** and a **B.Tech graduate in Com
 ### Featured Projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/NihalMohan9905/ai-prompt-builder">AI Prompt Builder</a></h4>
+      <p>Interactive React app for building clear, structured prompts for AI assistants, with 10 templates, a live preview, a prompt-strength score and saved prompts.</p>
+      <p>
+        <a href="https://nihalmohan9905.github.io/ai-prompt-builder/"><img src="https://img.shields.io/badge/Live%20demo-818cf8?style=flat-square" alt="Live demo" /></a>
+        <img src="https://img.shields.io/badge/React-1f2937?style=flat-square" alt="React" />
+        <img src="https://img.shields.io/badge/JavaScript-1f2937?style=flat-square" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Prompt%20engineering-1f2937?style=flat-square" alt="Prompt engineering" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/NihalMohan9905/NihalMohan9905.github.io">Portfolio Website</a></h4>
+      <p>My personal portfolio, built with React and AI tools: dark and light themes, typing and scroll animations, a project filter and interactive cards.</p>
+      <p>
+        <a href="https://nihalmohan9905.github.io/"><img src="https://img.shields.io/badge/Live%20site-818cf8?style=flat-square" alt="Live site" /></a>
+        <img src="https://img.shields.io/badge/React-1f2937?style=flat-square" alt="React" />
+        <img src="https://img.shields.io/badge/CSS-1f2937?style=flat-square" alt="CSS" />
+        <img src="https://img.shields.io/badge/GitHub%20Pages-1f2937?style=flat-square" alt="GitHub Pages" />
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/NihalMohan9905/lawmate-ai-legal-assistant">LawMate – AI Legal Assistant</a></h4>
