@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Nihal Mohan Kasturi – Web Developer" width="100%" />
+<img src="assets/banner-v2.svg" alt="Nihal Mohan Kasturi – Web Developer" width="100%" />
 
 <br/>
 
